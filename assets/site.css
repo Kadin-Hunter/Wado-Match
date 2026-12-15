@@ -1,10 +1,36 @@
-:root{color-scheme:light dark;--fg:#1d1d1f;--muted:#555;--bg:#faf8f4;--card:#fff;--line:#e4e0d8;--link:#8a3b2e}
-@media (prefers-color-scheme:dark){:root{--fg:#f2f0ec;--muted:#b5b0a8;--bg:#161514;--card:#201f1d;--line:#34312d;--link:#e59a86}}
-*{box-sizing:border-box}body{margin:0;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;color:var(--fg);background:var(--bg)}
-.wrap{max-width:720px;margin:0 auto;padding:24px 20px 48px}a{color:var(--link)}
-.skip-link{position:absolute;left:-999px}.skip-link:focus{left:12px;top:12px}
-header,footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-footer{margin-top:32px;color:var(--muted);font-size:15px}nav a{margin-left:16px}
-.wordmark{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--fg);text-decoration:none}.wordmark img{width:36px;height:36px;border-radius:8px}
-main{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px}
-h1{margin-top:0;line-height:1.2}h2{margin-top:28px;font-size:20px}.intro{color:var(--muted)}
+/* HunterOPS brand, 2026-09-07 */
+:root{
+  --ink:#171928; --paper:#F5F6FA; --white:#FFFFFF;
+  --purple:#33178B; --purple-rev:#9279FB; --teal:#1FA6A8; --gold:#E8C078;
+  --lavender:#B5ACD4; --muted:#5A5470;
+  --font:"Avenir Next","Avenir",-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font:400 17px/1.6 var(--font);color:var(--ink);background:var(--paper)}
+a{color:var(--purple);font-weight:500}
+.skip-link{position:absolute;left:-999px}.skip-link:focus{left:12px;top:12px;background:var(--white);padding:8px}
+
+/* six-row header, web edition */
+.ho-strip{height:6px;background:var(--ink)}
+.ho-logo{background:var(--ink);padding:20px 24px 8px}
+.ho-logo a{display:inline-block}
+.ho-logo img{width:200px;height:auto;display:block}
+.ho-title{background:var(--ink);color:var(--white);padding:4px 24px 18px;font-weight:600;font-size:28px;line-height:1.2;margin:0}
+.ho-sub{background:var(--purple);color:var(--lavender);padding:8px 24px;font-weight:500;font-size:14px}
+.ho-sub a{color:var(--white);margin-right:20px;text-decoration:none}
+.ho-sub a[aria-current]{text-decoration:underline;text-underline-offset:4px}
+.ho-intro{background:var(--paper);color:var(--ink);padding:14px 24px;font-size:16px;border-bottom:1px solid var(--lavender)}
+.ho-spacer{height:10px;background:var(--white)}
+
+.wrap{max-width:760px;margin:0 auto}
+main{background:var(--white);padding:8px 24px 32px}
+h2{font-weight:600;font-size:20px;margin:28px 0 8px}
+p{margin:0 0 12px}
+.ho-action{display:inline-block;background:var(--teal);color:var(--ink);font-weight:600;text-decoration:none;padding:12px 20px;margin:4px 0 8px}
+.ho-action:focus-visible{outline:3px solid var(--purple);outline-offset:2px}
+.ho-note{color:var(--muted);font-size:15px}
+.ho-callout{border-left:4px solid var(--gold);background:var(--paper);padding:12px 16px;margin:16px 0}
+
+footer{background:var(--ink);color:var(--lavender);padding:16px 24px;font-size:14px;font-weight:500;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer a{color:var(--white)}footer nav a{margin-left:16px}
+@media (max-width:520px){.ho-title{font-size:24px}footer nav a{margin:0 16px 0 0}}
